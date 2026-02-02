@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Whole Life ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3, #ffd1dc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px;
+      border-radius: 25px;
+      text-align: center;
+      width: 360px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      color: #ff4d6d;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #333;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #444;
+      font-size: 15px;
+      line-height: 1.7;
+      white-space: pre-line;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 26px;
+      border: none;
+      background: linear-gradient(to right, #ff4d6d, #ff758c);
+      color: white;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    #hiddenMsg {
+      margin-top: 20px;
+      font-weight: 500;
+      color: #222;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255,255,255,0.8);
+      font-size: 20px;
+      animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+      from { transform: translateY(100vh); }
+      to { transform: translateY(-10vh); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎂 Happy Birthday 🎂</h1>
+
+    <h2>
+      My Whole Life, My Wifey ❤️  
+      <br>
+      <small>
+        Janvi — jo sirf naam nahi,  
+        meri duaon ka sabse khoobsurat jawab hai.
+      </small>
+    </h2>
+
+    <p>
+Aaj ka din sirf birthday nahi hai,  
+aaj us roshni ka din hai  
+jisne meri zindagi ko aur bhi khoobsurat bana diya.
+
+Aapki simplicity, aapki respect,  
+aur aapki muskurahat—  
+sab kuch itna khaas hai  
+ki alfaaz kam pad jaate hain.
+    </p>
+
+    <button onclick="showMessage()">Click to Feel How Special You Are 💖</button>
+
+    <p id="hiddenMsg"></p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("hiddenMsg").innerText =
+`Janvi ❤️
+
+Main koi vaada ya show-off nahi karta,
+par itna dil se kehna chahta hoon—
+
+Aap meri zindagi ka woh hissa ho
+jiske saath future sochna sukoon deta hai.
+
+Main hamesha aapki respect,
+aapki khushi
+aur aapki smile ka khayal rakhna chahta hoon.
+
+Happy Birthday,
+My Whole Life, My Wifey 🎉💐`;
+    }
+
+    // floating hearts
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }, 400);
+  </script>
+
+</body>
+</html>
